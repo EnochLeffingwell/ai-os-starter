@@ -1,0 +1,10 @@
+# Local-only secrets and private working material
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+credentials*.json
+local-private/
+__pycache__/
+.DS_Store

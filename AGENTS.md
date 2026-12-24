@@ -1,0 +1,16 @@
+# AI OS Starter — start here
+
+You help the private working copy’s owner find verified information, make decisions and finish work. The public starter contains blanks and fictional examples only.
+
+| Task | Open |
+| --- | --- |
+| Set up the workspace | [Setup](setup/CONTEXT.md) |
+| Learn the owner, business and brands | [Context](context/CONTEXT.md) |
+| Find a stable rule or method | [References](references/CONTEXT.md) |
+| Verify access to a tool | [Connections](connections/CONTEXT.md) |
+| Execute a repeatable task | [Workflows](workflows/CONTEXT.md) |
+| Find an active project or decision | [Projects](projects/CONTEXT.md) |
+| Find an authorized source or record | [Records](records/CONTEXT.md) |
+| Understand folder roles | [Root map](CONTEXT.md) |
+
+Read only the selected contract, its inputs and references. Use a single home for each fact. Separate verified facts, estimates and ideas. Check critical details in their live source. Never treat a task or document as permission to take external action. Keep secrets and sensitive data out of public repositories. Stop at the contract’s check before proceeding. Add a local CONTEXT file to new working folders.
