@@ -1,5 +1,6 @@
 # Stable references
 
+- [Project handoff](project-handoff.md)
 - [Intake and filing](intake-routing.md)
 - [Operating principles](operating-principles.md)
 - [Source authority and safety](source-authority.md)

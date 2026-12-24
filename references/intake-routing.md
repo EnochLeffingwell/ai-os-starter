@@ -10,7 +10,7 @@ One job: when the owner supplies information to their private AI OS without givi
 
 ## Process
 
-1. Verify the workspace is private and the owner has supplied or authorized the material for this purpose. Identify the actual brand, person or project from evidence; ask only when identity or scope is genuinely ambiguous.
+1. Follow [the privacy check](../setup/private-repo-check.md) to verify the exact remote is private and the owner has supplied or authorized the material for this purpose. Identify the actual brand, person or project from evidence; ask only when identity or scope is genuinely ambiguous.
 2. Classify the information by what it is. A single source may inform several existing topics.
 
 | If the content is about... | Canonical home |

@@ -2,6 +2,8 @@
 
 | Test | Evidence to record |
 | --- | --- |
+| Privacy | Exact remote is verified Private and is not the public starter or a public fork. |
+| Project handoff | A fictional update reaches the correct private project record once and is read back. |
 | Context | A fresh assistant answers a real business question from the right source. |
 | Connections | One exact, authorized and harmless live lookup matches the source. |
 | Capabilities | One workflow produces a usable artifact and passes its check. |
