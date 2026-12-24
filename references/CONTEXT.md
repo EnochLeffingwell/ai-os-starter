@@ -1,5 +1,6 @@
 # Stable references
 
+- [Intake and filing](intake-routing.md)
 - [Operating principles](operating-principles.md)
 - [Source authority and safety](source-authority.md)
 - [Voice starter](voice.md)
