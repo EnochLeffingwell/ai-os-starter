@@ -17,7 +17,7 @@ Start with one real business result. Do not automate an unproven process.
 
 ## Set it up
 
-1. Create a **private** copy of this public template before adding your own context or connecting tools. Never put real client data, credentials or private recordings in this public starter.
+1. Create your own **private** repository before adding business context or connecting tools. **Do not click Fork:** a fork of this public repository is also public. If you see **Use this template**, choose **Create a new repository**, select **Private**, then create it. Otherwise, choose **Code → Download ZIP**, extract it, and copy the files into a new private GitHub repository (include dotfiles such as `.gitignore`). Verify the **Private** badge on your own repository before entering any real information. Never put real client data, credentials, or private recordings in this public starter. See [GitHub’s template guide](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template) and [fork visibility rules](https://docs.github.com/en/pull-requests/reference/forks).
 2. Open that copy with a file-capable AI assistant. Ask it to read [AGENTS.md](AGENTS.md), then follow [the setup lesson](setup/CONTEXT.md).
 3. Answer the [business interview](setup/interview.md) one question at a time. Save confirmed information in the appropriate reference file and mark gaps as unknown.
 4. Register your existing apps and prove one read-only connection. Choose one manual task to eliminate, automate or delegate.
